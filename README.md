@@ -165,7 +165,15 @@ The results demonstrate that the **Concat Fusion with 3 Radar Features** signifi
 
 Using the best-performing `Concat 3-feat` model, inference on test samples visually demonstrates a dense and structured depth map that aligns closely with the ground truth LiDAR, heavily improving upon the camera-only depth prediction despite the inherent sparsity of the radar point clouds.
 
+<img src="inference_results/00000_inference.png" width="1000">
+<br>
 <img src="inference_results/00100_inference.png" width="1000">
+<br>
+<img src="inference_results/00200_inference.png" width="1000">
+<br>
+<img src="inference_results/00300_inference.png" width="1000">
+<br>
+<img src="inference_results/00400_inference.png" width="1000">
 
 *(Left to Right: Original Image, Relative Depth (Camera-Only), Predicted Depth (Fusion), LiDAR Ground Truth)*
 
